@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Velero Cigars - Brand Voice</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=Cormorant+Garamond:wght@400;600&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              velero: {
+                burgundy: '#4B0E2A',
+                navy: '#082140',
+                gold: '#C9A365',
+              }
+            },
+            fontFamily: {
+              'aviano-heavy': ['Cinzel', 'serif'],
+              'aviano-medium': ['Cinzel', 'serif'],
+              'aviano-body': ['Cormorant Garamond', 'serif'],
+            },
+            letterSpacing: {
+              'widest-plus': '0.15em',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Enforcing specific font weights to map to the requested font names */
+      .font-aviano-heavy {
+        font-family: 'Cinzel', serif;
+        font-weight: 900;
+      }
+      .font-aviano-medium {
+        font-family: 'Cinzel', serif;
+        font-weight: 600;
+      }
+      .font-aviano-body {
+        font-family: 'Cormorant Garamond', serif;
+        font-weight: 400; 
+      }
+      body {
+        background-color: #000;
+        overflow: hidden; /* Prevent scrolling outside slide container */
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.556.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
